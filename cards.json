@@ -25215,7 +25215,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "EX18BT/MGS-2-002",
@@ -25231,7 +25237,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500
   },
   {
     "id": "EX18BT/MGS-2-003",
@@ -25247,7 +25258,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色"
   },
   {
     "id": "EX18BT/MGS-2-004",
@@ -25264,7 +25279,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色"
   },
   {
     "id": "EX18BT/MGS-2-005",
@@ -25281,7 +25300,13 @@
       "▼"
     ],
     "effectHtml": "此角色離開場上時，從自己場外選擇最多１張能源需求２或以下的黃色〈千石 撫子〉，以休息狀態在自己場上登場。<br> 登場時  抽１張卡。從自己場外選擇最多１張黃色場域卡，以休息狀態在自己能源線登場。<br> 主起動  在前線的情況 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_turn1.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將自己場上１張場域退場。如這樣做，此角色在本回合中，獲得 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/keyword_impact1.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_raid.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將此卡加入手牌，或在滿足能源需求的情況下進行突襲。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
-    "nameHtml": "千石 撫子 〈千石 撫子〉"
+    "nameHtml": "千石 撫子 〈千石 撫子〉",
+    "energyColor": "Yellow",
+    "energy": 8,
+    "ap": 1,
+    "type": "角色",
+    "bp": 5000,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "EX18BT/MGS-2-006",
@@ -25296,8 +25321,14 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Fire Sisters"
+    ],
+    "energyColor": "Yellow",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 1000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-007",
@@ -25313,8 +25344,12 @@
       "U★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Fire Sisters"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-008",
@@ -25330,8 +25365,13 @@
       "SR★★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Fire Sisters"
+    ],
+    "energyColor": "Yellow",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "EX18BT/MGS-2-009",
@@ -25346,8 +25386,12 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Fire Sisters"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 500,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "EX18BT/MGS-2-010",
@@ -25363,8 +25407,13 @@
       "U★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Fire Sisters"
+    ],
+    "energyColor": "Yellow",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000
   },
   {
     "id": "EX18BT/MGS-2-011",
@@ -25380,8 +25429,14 @@
       "SR★★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Fire Sisters"
+    ],
+    "energyColor": "Yellow",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "EX18BT/MGS-2-012",
@@ -25397,7 +25452,10 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "場域",
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "EX18BT/MGS-2-013",
@@ -25413,7 +25471,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-014",
@@ -25429,7 +25491,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Purple",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000
   },
   {
     "id": "EX18BT/MGS-2-015",
@@ -25447,7 +25514,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Purple",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-016",
@@ -25463,7 +25536,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Purple",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-017",
@@ -25479,7 +25558,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Purple",
+    "energy": 4,
+    "ap": 2,
+    "type": "角色",
+    "bp": 5000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "EX18BT/MGS-2-018",
@@ -25495,7 +25580,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Purple",
+    "energy": 4,
+    "ap": 2,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "EX18BT/MGS-2-019",
@@ -25511,7 +25602,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Purple",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "EX18BT/MGS-2-020",
@@ -25527,7 +25624,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-021",
@@ -25544,7 +25645,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Purple",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "EX18BT/MGS-2-022",
@@ -25561,7 +25668,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-023",
@@ -25578,7 +25689,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Purple",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "EX18BT/MGS-2-024",
@@ -25594,7 +25711,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Purple",
+    "energy": 4,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-025",
@@ -25610,7 +25732,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "EX18BT/MGS-2-026",
@@ -25626,7 +25753,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "EX18BT/MGS-2-027",
@@ -25643,7 +25776,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "EX18BT/MGS-2-028",
@@ -25659,7 +25798,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "EX18BT/MGS-2-029",
@@ -25675,7 +25818,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-030",
@@ -25692,7 +25840,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-031",
@@ -25709,7 +25863,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000
   },
   {
     "id": "EX18BT/MGS-2-032",
@@ -25726,7 +25885,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 5,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "EX18BT/MGS-2-033",
@@ -25742,7 +25906,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "EX18BT/MGS-2-034",
@@ -25758,7 +25926,10 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500
   },
   {
     "id": "EX18BT/MGS-2-035",
@@ -25775,7 +25946,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[COLOR] Play one green character card with 2 or less required energy and 1 AP cost from your hand set to active onto your field."
   },
   {
     "id": "EX18BT/MGS-2-036",
@@ -25792,7 +25969,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 4,
+    "ap": 2,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "EX18BT/MGS-2-037",
@@ -25809,7 +25992,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 5,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "EX18BT/MGS-2-038",
@@ -25825,7 +26014,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-039",
@@ -25841,7 +26034,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500
   },
   {
     "id": "EX18BT/MGS-2-040",
@@ -25858,7 +26056,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "EX18BT/MGS-2-041",
@@ -25875,7 +26079,12 @@
       "▼"
     ],
     "effectHtml": "自己前線擁有能源需求２的角色及能源需求３的角色的情況下，此角色的BP+1000。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_draw.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
-    "nameHtml": "忍野 忍"
+    "nameHtml": "忍野 忍",
+    "energyColor": "Green",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-042",
@@ -25892,7 +26101,12 @@
       "▼"
     ],
     "effectHtml": "自己前線擁有能源需求２的角色及能源需求３的角色的情況下，此角色不會被BP4000或以上的角色阻擋。<br> 攻擊時  抽１張卡，然後將自己１張手牌放置到場外。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
-    "nameHtml": "忍野 忍"
+    "nameHtml": "忍野 忍",
+    "energyColor": "Green",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500
   },
   {
     "id": "EX18BT/MGS-2-043",
@@ -25908,7 +26122,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-044",
@@ -25925,7 +26144,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "EX18BT/MGS-2-045",
@@ -25942,7 +26167,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500
   },
   {
     "id": "EX18BT/MGS-2-046",
@@ -25959,7 +26189,11 @@
       "▼"
     ],
     "effectHtml": "<img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/keyword_step.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> (在自己的移動階段可從前線移動到能源線)<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/keyword_impact_nullify.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> (與此角色戰鬥的角色，在本次戰鬥中失去衝擊)<br>主起動  在能源線的情況 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_turn1.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 只有在自己前線擁有能源需求１的角色及能源需求３的角色的情況下才可以發動。將此角色移動到前線，並且此角色在本回合中，BP+1000。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
-    "nameHtml": "斧乃木 余接"
+    "nameHtml": "斧乃木 余接",
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色"
   },
   {
     "id": "EX18BT/MGS-2-047",
@@ -25976,7 +26210,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[COLOR] Play one green character card with 2 or less required energy and 1 AP cost from your hand set to active onto your field."
   },
   {
     "id": "EX18BT/MGS-2-048",
@@ -25992,7 +26231,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-049",
@@ -26008,7 +26253,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 2,
+    "type": "角色",
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "EX18BT/MGS-2-050",
@@ -26025,7 +26275,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-051",
@@ -26041,7 +26295,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500
   },
   {
     "id": "EX18BT/MGS-2-052",
@@ -26057,7 +26316,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-053",
@@ -26074,7 +26339,12 @@
       "▼"
     ],
     "effectHtml": "自己回合中  自己前線擁有能源需求１的角色及能源需求２的角色的情況下，此角色的BP+500。<br> 登場時  從自己手牌選擇最多１張能源需求３或以下及AP消耗１的綠色角色卡，以休息狀態在自己場上登場。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_raid.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將此卡加入手牌，或在滿足能源需求的情況下進行突襲。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
-    "nameHtml": "八九寺 真宵 〈八九寺 真宵〉"
+    "nameHtml": "八九寺 真宵 〈八九寺 真宵〉",
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "EX18BT/MGS-2-054",
@@ -26091,7 +26361,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "EX18BT/MGS-2-055",
@@ -26107,7 +26382,10 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "場域",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "EX18BT/MGS-2-056",
@@ -26123,7 +26401,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-057",
@@ -26139,7 +26422,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 4,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[SPECIAL] Choose one character on your opponent's front line and sideline it."
   },
   {
     "id": "EX18BT/MGS-2-058",
@@ -26156,7 +26444,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[FINAL] If you have 0 life, place the top card of your deck into your life area."
   },
   {
     "id": "EX18BT/MGS-2-059",
@@ -26173,7 +26466,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[SPECIAL] Choose one character on your opponent's front line and sideline it."
   },
   {
     "id": "EX18BT/MGS-2-060",
@@ -26189,7 +26487,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-061",
@@ -26206,7 +26509,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[FINAL] If you have 0 life, place the top card of your deck into your life area."
   },
   {
     "id": "EX18BT/MGS-2-062",
@@ -26223,7 +26531,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-063",
@@ -26239,7 +26551,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Red",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-064",
@@ -26256,7 +26574,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Red",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "EX18BT/MGS-2-065",
@@ -26272,7 +26596,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Red",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-066",
@@ -26289,7 +26618,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Red",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色"
   },
   {
     "id": "EX18BT/MGS-2-067",
@@ -26306,7 +26639,12 @@
       "▼"
     ],
     "effectHtml": "自己場外擁有９張卡或以下的情況下，自己場上及突襲源的此卡的能源需求減少 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_hexa_red3.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 。<br> 登場時  從自己牌庫上面查看３張卡，將最多１張角色卡公開並加入手牌，將餘下的卡以任意順序放置到牌庫下面。有加入手牌的情況下，將自己１張手牌放置到場外。此卡的能源需求是１或以上的情況下，從以下選擇最多１項。<br>．選擇自己場上１張角色，本回合中，BP+1000。<br>．選擇自己場上１張〈戰場原 黑儀〉以外的角色，自己下回合開始為止，給予「此角色不會被對手的效果選擇。」。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_draw.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
-    "nameHtml": "戰場原 黑儀"
+    "nameHtml": "戰場原 黑儀",
+    "energyColor": "Red",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "EX18BT/MGS-2-068",
@@ -26322,7 +26660,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Red",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色"
   },
   {
     "id": "EX18BT/MGS-2-069",
@@ -26338,7 +26680,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Red",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "EX18BT/MGS-2-070",
@@ -26354,7 +26702,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Red",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000
   },
   {
     "id": "EX18BT/MGS-2-071",
@@ -26371,7 +26724,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Red",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色"
   },
   {
     "id": "EX18BT/MGS-2-072",
@@ -26387,7 +26744,10 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[COLOR] Choose one character with 2500 or less BP on your opponent's front line and sideline it."
   },
   {
     "id": "EX18BT/MGS-2-073",
@@ -26404,7 +26764,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Red",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[FINAL] If you have 0 life, place the top card of your deck into your life area."
   },
   {
     "id": "EX18BT/MGS-2-AP01",
@@ -26414,7 +26779,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "EX18BT/MGS-2-AP02",
@@ -26424,7 +26790,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "EX18BT/MGS-2-AP03",
@@ -26434,7 +26801,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "EX18BT/MGS-2-AP04",
@@ -26444,7 +26812,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "EX18BT/MGS-2-AP05",
@@ -26454,7 +26823,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "EX18BT/MGS-2-AP06",
@@ -26464,7 +26834,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "EX18BT/MGS-2-AP07",
@@ -26474,7 +26845,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "EX18BT/MGS-2-AP08",
@@ -26484,7 +26856,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "EX18BT/MGS-2-AP09",
@@ -26494,7 +26867,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "EX18BT/MGS-2-AP10",
@@ -26504,7 +26878,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "EX18BT/MGS-2-AP11",
@@ -26514,7 +26889,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "PC01BT/IMS-3-001",
@@ -40389,7 +40765,7 @@
   },
   {
     "id": "UA05NC/MHA-3-AP01",
-    "name": "入手方法：\nNEW CARD SELECTION - 僕のヒーローアカデミア",
+    "name": "入手方法：NEW CARD SELECTION - 僕のヒーローアカデミア",
     "rarity": "SP",
     "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=MHA-3-AP01",
     "source": "Rugia sync",
@@ -40399,7 +40775,7 @@
     "traits": [
       "▼"
     ],
-    "nameHtml": "入手方法：<br>NEW CARD SELECTION - 僕のヒーローアカデミア"
+    "nameHtml": "入手方法：NEW CARD SELECTION - 僕のヒーローアカデミア"
   },
   {
     "id": "UA05ST/KMY-1-001",
@@ -140850,7 +141226,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA58BT/DGM-1-002",
@@ -140866,7 +141247,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-003",
@@ -140883,7 +141268,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA58BT/DGM-1-004",
@@ -140898,8 +141289,13 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA58BT/DGM-1-005",
@@ -140915,8 +141311,13 @@
       "SR★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA58BT/DGM-1-006",
@@ -140931,8 +141332,12 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-007",
@@ -140946,10 +141351,16 @@
       "U★"
     ],
     "traits": [
-      "▼"
+      "Black Order"
     ],
     "effectHtml": "<img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/keyword_impact_nullify.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> (與此角色戰鬥的角色，在本次戰鬥中失去衝擊)<br>抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
-    "nameHtml": "艾倫．獲加<br>特徵：黑色教團"
+    "nameHtml": "艾倫．獲加<br>特徵：黑色教團",
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-008",
@@ -140965,8 +141376,14 @@
       "R★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[COLOR] Choose one character with 3500 or less BP on your opponent's front line and return it to their hand."
   },
   {
     "id": "UA58BT/DGM-1-009",
@@ -140981,10 +141398,16 @@
       "SR★★★"
     ],
     "traits": [
-      "▼"
+      "Black Order"
     ],
     "effectHtml": "登場時  自己場上的［特徵：黑色教團］的卡名有４種或以上的情況下，選擇對手前線最多１張BP3500或以下的角色，放置到對手牌庫下面。有放置到牌庫下面的情況下，對手抽最多１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_raid.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將此卡加入手牌，或在滿足能源需求的情況下進行突襲。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
-    "nameHtml": "艾倫．獲加<br>特徵：黑色教團 〈艾倫．獲加〉<br>在前線的情況 〈艾倫．獲加〉以外，自己前線原BP3500或以下的角色不會被對手的［角色．事件卡］效果選擇。"
+    "nameHtml": "艾倫．獲加<br>特徵：黑色教團 〈艾倫．獲加〉<br>在前線的情況 〈艾倫．獲加〉以外，自己前線原BP3500或以下的角色不會被對手的［角色．事件卡］效果選擇。",
+    "energyColor": "Blue",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA58BT/DGM-1-010",
@@ -140997,10 +141420,14 @@
       "C"
     ],
     "traits": [
-      "▼"
+      "Black Order"
     ],
     "effectHtml": "登場時  可將自己１張手牌放置到場外。如這樣做，從自己牌庫上面查看１張卡，然後放置到牌庫上面或下面，然後抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_color.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 選擇對手前線１張BP3500或以下的角色返回手牌。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
-    "nameHtml": "神田 由<br>特徵：黑色教團"
+    "nameHtml": "神田 由<br>特徵：黑色教團",
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[COLOR] Choose one character with 3500 or less BP on your opponent's front line and return it to their hand."
   },
   {
     "id": "UA58BT/DGM-1-011",
@@ -141016,8 +141443,12 @@
       "U★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA58BT/DGM-1-012",
@@ -141033,8 +141464,13 @@
       "R★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000
   },
   {
     "id": "UA58BT/DGM-1-013",
@@ -141050,8 +141486,14 @@
       "R★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA58BT/DGM-1-014",
@@ -141067,8 +141509,12 @@
       "SR★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色"
   },
   {
     "id": "UA58BT/DGM-1-015",
@@ -141083,10 +141529,16 @@
       "SR★★★"
     ],
     "traits": [
-      "▼"
+      "Black Order"
     ],
     "effectHtml": "登場時  自己回合中，自己前線沒有〈神田 由〉以外的［特徵：黑色教團］的情況下，可將自己１張手牌放置到場外。如這樣做，從自己場外選擇最多１張［特徵：六幻］，將自己牌庫上面『與該卡的能源需求數目相同張數』的卡放置到場外，並且無視能源需求數目使用被選擇的卡而不需要支付AP。透過此效果使用完的卡，由放置到場外改為放置到移除區。<br> 退場時  將自己牌庫上面５張卡放置到場外，然後將此卡放置到自己牌庫上面。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_raid.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將此卡加入手牌，或在滿足能源需求的情況下進行突襲。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
-    "nameHtml": "神田 由<br>特徵：黑色教團 〈神田 由〉"
+    "nameHtml": "神田 由<br>特徵：黑色教團 〈神田 由〉",
+    "energyColor": "Blue",
+    "energy": 5,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA58BT/DGM-1-016",
@@ -141101,8 +141553,14 @@
       "U"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA58BT/DGM-1-017",
@@ -141117,8 +141575,13 @@
       "U"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500
   },
   {
     "id": "UA58BT/DGM-1-018",
@@ -141133,8 +141596,14 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-019",
@@ -141149,8 +141618,14 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA58BT/DGM-1-020",
@@ -141165,8 +141640,13 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-021",
@@ -141181,8 +141661,13 @@
       "U"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-022",
@@ -141197,8 +141682,14 @@
       "U"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 2,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA58BT/DGM-1-023",
@@ -141213,8 +141704,11 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1000
   },
   {
     "id": "UA58BT/DGM-1-024",
@@ -141230,8 +141724,14 @@
       "R★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA58BT/DGM-1-025",
@@ -141245,10 +141745,14 @@
       "C★"
     ],
     "traits": [
-      "▼"
+      "Black Order"
     ],
     "effectHtml": "登場時  從自己牌庫上面查看１張卡，然後放置到牌庫上面或下面。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_draw.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
-    "nameHtml": "拉比<br>特徵：黑色教團"
+    "nameHtml": "拉比<br>特徵：黑色教團",
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-026",
@@ -141264,8 +141768,14 @@
       "R★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA58BT/DGM-1-027",
@@ -141282,8 +141792,13 @@
       "SR★★★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 2,
+    "type": "角色",
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA58BT/DGM-1-028",
@@ -141298,8 +141813,13 @@
       "U"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500
   },
   {
     "id": "UA58BT/DGM-1-029",
@@ -141315,8 +141835,12 @@
       "C★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA58BT/DGM-1-030",
@@ -141332,8 +141856,13 @@
       "U★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000
   },
   {
     "id": "UA58BT/DGM-1-031",
@@ -141348,8 +141877,14 @@
       "U"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-032",
@@ -141366,8 +141901,13 @@
       "SR★★★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA58BT/DGM-1-033",
@@ -141382,8 +141922,13 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Blue",
+    "energy": 2,
+    "ap": 1,
+    "type": "場域",
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA58BT/DGM-1-034",
@@ -141399,7 +141944,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[FINAL] If you have 0 life, place the top card of your deck into your life area."
   },
   {
     "id": "UA58BT/DGM-1-035",
@@ -141415,7 +141965,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 4,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[SPECIAL] Choose one character on your opponent's front line and sideline it."
   },
   {
     "id": "UA58BT/DGM-1-036",
@@ -141431,7 +141986,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[FINAL] If you have 0 life, place the top card of your deck into your life area."
   },
   {
     "id": "UA58BT/DGM-1-037",
@@ -141447,7 +142007,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 4,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[SPECIAL] Choose one character on your opponent's front line and sideline it."
   },
   {
     "id": "UA58BT/DGM-1-038",
@@ -141462,8 +142027,13 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Mugen"
+    ],
+    "energyColor": "Blue",
+    "energy": 1,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA58BT/DGM-1-039",
@@ -141478,8 +142048,13 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Mugen"
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-040",
@@ -141494,8 +142069,13 @@
       "U"
     ],
     "traits": [
-      "▼"
-    ]
+      "Mugen"
+    ],
+    "energyColor": "Blue",
+    "energy": 5,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[SPECIAL] Choose one character on your opponent's front line and sideline it."
   },
   {
     "id": "UA58BT/DGM-1-041",
@@ -141511,7 +142091,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-042",
@@ -141527,7 +142111,10 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1000
   },
   {
     "id": "UA58BT/DGM-1-043",
@@ -141542,8 +142129,12 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-044",
@@ -141559,8 +142150,14 @@
       "C★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Purple",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA58BT/DGM-1-045",
@@ -141575,8 +142172,13 @@
       "U"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Purple",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500
   },
   {
     "id": "UA58BT/DGM-1-046",
@@ -141592,8 +142194,13 @@
       "R★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Purple",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA58BT/DGM-1-047",
@@ -141610,8 +142217,13 @@
       "SR★★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Purple",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[COLOR] Play one purple character card with 2 or less required energy and 1 AP cost from your sideline set to active onto your front line."
   },
   {
     "id": "UA58BT/DGM-1-048",
@@ -141626,8 +142238,12 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-049",
@@ -141642,8 +142258,13 @@
       "U"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Purple",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000
   },
   {
     "id": "UA58BT/DGM-1-050",
@@ -141659,8 +142280,14 @@
       "SR★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Purple",
+    "energy": 5,
+    "ap": 2,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA58BT/DGM-1-051",
@@ -141675,8 +142302,13 @@
       "U"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Purple",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500
   },
   {
     "id": "UA58BT/DGM-1-052",
@@ -141692,8 +142324,12 @@
       "U★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-053",
@@ -141709,8 +142345,14 @@
       "R★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Purple",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-054",
@@ -141725,8 +142367,14 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Purple",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-055",
@@ -141742,8 +142390,14 @@
       "C★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Purple",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA58BT/DGM-1-056",
@@ -141759,8 +142413,13 @@
       "SR★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Black Order"
+    ],
+    "energyColor": "Purple",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500
   },
   {
     "id": "UA58BT/DGM-1-057",
@@ -141775,8 +142434,14 @@
       "U"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "energyColor": "Purple",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-058",
@@ -141791,8 +142456,14 @@
       "U"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "energyColor": "Purple",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-059",
@@ -141807,8 +142478,11 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500
   },
   {
     "id": "UA58BT/DGM-1-060",
@@ -141823,8 +142497,13 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "energyColor": "Purple",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA58BT/DGM-1-061",
@@ -141840,8 +142519,14 @@
       "R★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "energyColor": "Purple",
+    "energy": 5,
+    "ap": 2,
+    "type": "角色",
+    "bp": 5000,
+    "trigger": "[SPECIAL] Choose one character on your opponent's front line and sideline it."
   },
   {
     "id": "UA58BT/DGM-1-062",
@@ -141856,8 +142541,12 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-063",
@@ -141868,8 +142557,14 @@
     "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=DGM-1-063",
     "source": "Rugia sync",
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "energyColor": "Purple",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-064",
@@ -141885,8 +142580,13 @@
       "R★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "energyColor": "Purple",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000
   },
   {
     "id": "UA58BT/DGM-1-065",
@@ -141902,8 +142602,14 @@
       "SR★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "energyColor": "Purple",
+    "energy": 5,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA58BT/DGM-1-066",
@@ -141918,8 +142624,12 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA58BT/DGM-1-067",
@@ -141935,8 +142645,14 @@
       "R★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "energyColor": "Purple",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA58BT/DGM-1-068",
@@ -141952,8 +142668,14 @@
       "SR★★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "energyColor": "Purple",
+    "energy": 5,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA58BT/DGM-1-069",
@@ -141968,8 +142690,12 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-070",
@@ -141984,8 +142710,12 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA58BT/DGM-1-071",
@@ -142000,8 +142730,14 @@
       "U"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "energyColor": "Purple",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-072",
@@ -142017,8 +142753,14 @@
       "R★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "energyColor": "Purple",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[COLOR] Play one purple character card with 2 or less required energy and 1 AP cost from your sideline set to active onto your front line."
   },
   {
     "id": "UA58BT/DGM-1-073",
@@ -142035,8 +142777,14 @@
       "SR★★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "energyColor": "Purple",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3500,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA58BT/DGM-1-074",
@@ -142051,8 +142799,14 @@
       "U"
     ],
     "traits": [
-      "▼"
-    ]
+      "Noah Family"
+    ],
+    "energyColor": "Purple",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA58BT/DGM-1-075",
@@ -142068,7 +142822,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Purple",
+    "energy": 3,
+    "ap": 1,
+    "type": "場域"
   },
   {
     "id": "UA58BT/DGM-1-076",
@@ -142084,7 +142842,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Purple",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[FINAL] If you have 0 life, place the top card of your deck into your life area."
   },
   {
     "id": "UA58BT/DGM-1-077",
@@ -142100,7 +142863,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Purple",
+    "energy": 4,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA58BT/DGM-1-078",
@@ -142116,7 +142884,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Purple",
+    "energy": 4,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[SPECIAL] Choose one character on your opponent's front line and sideline it."
   },
   {
     "id": "UA58BT/DGM-1-079",
@@ -142132,7 +142905,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Purple",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[FINAL] If you have 0 life, place the top card of your deck into your life area."
   },
   {
     "id": "UA58BT/DGM-1-080",
@@ -142148,7 +142926,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Purple",
+    "energy": 4,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA58BT/DGM-1-AP01",
@@ -142158,7 +142941,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA58BT/DGM-1-AP02",
@@ -142168,7 +142952,8 @@
     "traits": [
       "▼"
     ],
-    "nameHtml": "入手方法：<br>D.Gray-man【UA58BT】"
+    "nameHtml": "入手方法：<br>D.Gray-man【UA58BT】",
+    "type": "AP"
   },
   {
     "id": "UA58BT/DGM-1-AP03",
@@ -142178,7 +142963,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA58BT/DGM-1-AP04",
@@ -142188,7 +142974,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA58BT/DGM-1-AP05",
@@ -142198,7 +142985,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA58BT/DGM-1-AP06",
@@ -142208,7 +142996,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA58BT/DGM-1-AP07",
@@ -142218,7 +143007,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA58BT/DGM-1-AP08",
@@ -142228,7 +143018,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA58BT/DGM-1-AP09",
@@ -142238,7 +143029,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA58BT/DGM-1-AP10",
@@ -142248,7 +143040,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA58BT/DGM-1-AP11",
@@ -142258,7 +143051,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA58BT/DGM-1-AP12",
@@ -142268,7 +143062,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA59BT/UPD-1-000",
@@ -142278,6 +143073,22 @@
     "nameHtml": "東海帝王 自己其他手牌有６張或以上的情況下，此卡在全部地方的能源需求減少藍色3。",
     "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-000",
     "source": "Rugia sync",
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA59BT/UPD-1-003",
+    "name": "小栗帽",
+    "rarity": "C",
+    "effect": "此角色被突襲時，選擇自己場上最多１張角色，移動到別的戰線。(以任意順序處理突襲角色的 登場時  效果及此效果)\n 主起動  休息 將１張手牌放置到場外 選擇自己場上１張角色，移動到別的戰線。\n 抽１張卡。",
+    "effectHtml": "此角色被突襲時，選擇自己場上最多１張角色，移動到別的戰線。(以任意順序處理突襲角色的 登場時  效果及此效果)<br> 主起動  休息 將１張手牌放置到場外 選擇自己場上１張角色，移動到別的戰線。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_draw.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "小栗帽",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-003",
+    "source": "Rugia sync",
+    "variants": [
+      "C"
+    ],
     "traits": [
       "▼"
     ]
@@ -142310,6 +143121,22 @@
     "source": "Rugia sync",
     "variants": [
       "R★★"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA59BT/UPD-1-013",
+    "name": "玉藻十字（Tamamo Cross）",
+    "rarity": "U",
+    "effect": "(在自己的移動階段可從前線移動到能源線)\n登場時  選擇自己場上最多１張角色，移動到別的戰線。\n 選擇對手前線１張角色休息，該角色下一次不會被激活。",
+    "effectHtml": "<img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/keyword_step.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> (在自己的移動階段可從前線移動到能源線)<br>登場時  選擇自己場上最多１張角色，移動到別的戰線。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_color.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 選擇對手前線１張角色休息，該角色下一次不會被激活。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "玉藻十字（Tamamo Cross）",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-013",
+    "source": "Rugia sync",
+    "variants": [
+      "U"
     ],
     "traits": [
       "▼"
@@ -142383,8 +143210,8 @@
     "id": "UA59BT/UPD-1-026",
     "name": "米浴（Rice Shower）",
     "rarity": "R★",
-    "effect": "登場時  抽１張卡，然後將自己１張手牌放置到場外。然後可支付１AP。如這樣做，抽１張卡，然後將自己１張手牌放置到場外，並且本回合中的主階段結束時，將自己全部手牌放置到場外。\n 抽１張卡。",
-    "effectHtml": "登場時  抽１張卡，然後將自己１張手牌放置到場外。然後可支付１AP。如這樣做，抽１張卡，然後將自己１張手牌放置到場外，並且本回合中的主階段結束時，將自己全部手牌放置到場外。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_draw.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "effect": "登場時  抽１張卡，然後將自己１張手牌放置到場外。然後可支付１AP。如這樣做，抽４張卡，然後將自己１張手牌放置到場外，並且本回合中的主階段結束時，將自己全部手牌放置到場外。\n 抽１張卡。",
+    "effectHtml": "登場時  抽１張卡，然後將自己１張手牌放置到場外。然後可支付１AP。如這樣做，抽４張卡，然後將自己１張手牌放置到場外，並且本回合中的主階段結束時，將自己全部手牌放置到場外。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_draw.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
     "nameHtml": "米浴（Rice Shower）",
     "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-026",
     "source": "Rugia sync",
@@ -142415,8 +143242,8 @@
     "id": "UA59BT/UPD-1-034",
     "name": "黃金船（Gold Ship） 在能源線的情況 自己攻擊階段結束時，可將？移動到前線。",
     "rarity": "U★",
-    "effect": "退場時  從自己場外選擇最多１張擁有  的卡？？\n 抽１張卡。",
-    "effectHtml": "退場時  從自己場外選擇最多１張擁有 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_final.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 的卡？？<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_draw.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "effect": "退場時  從自己場外選擇最多１張擁有  的卡加入手牌。\n 抽１張卡。",
+    "effectHtml": "退場時  從自己場外選擇最多１張擁有 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_final.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 的卡加入手牌。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_draw.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
     "nameHtml": "黃金船（Gold Ship） 在能源線的情況 自己攻擊階段結束時，可將？移動到前線。",
     "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-034",
     "source": "Rugia sync",
@@ -142495,6 +143322,38 @@
     ]
   },
   {
+    "id": "UA59BT/UPD-1-041",
+    "name": "菱亞馬遜（Hishi Amazon）",
+    "rarity": "U★",
+    "effect": "此角色是激活狀態的情況下，此角色的生產能源+  。",
+    "effectHtml": "此角色是激活狀態的情況下，此角色的生產能源+ <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_circle_blue.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "菱亞馬遜（Hishi Amazon）",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-041",
+    "source": "Rugia sync",
+    "variants": [
+      "U★"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA59BT/UPD-1-042",
+    "name": "摩耶重炮（Mayano Top Gun）",
+    "rarity": "U★",
+    "effect": "對手回合中  此角色的BP+2000。\n 登場時  選擇對手場上最多１張BP1500或以上的角色，本回合中，BP-1000。\n 抽１張卡。",
+    "effectHtml": "對手回合中  此角色的BP+2000。<br> 登場時  選擇對手場上最多１張BP1500或以上的角色，本回合中，BP-1000。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_draw.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "摩耶重炮（Mayano Top Gun）",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-042",
+    "source": "Rugia sync",
+    "variants": [
+      "U★"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
     "id": "UA59BT/UPD-1-043",
     "name": "氣槽（Air Groove）\n特徵：生徒會",
     "rarity": "R★★",
@@ -142511,15 +143370,32 @@
     ]
   },
   {
+    "id": "UA59BT/UPD-1-047",
+    "name": "魯鐸象徵（Symboli Rudolf）\n特徵：生徒會",
+    "rarity": "R",
+    "effect": "主起動  休息 將自己場上１張能源需求３或以下的角色放置到自己牌庫下面。如這樣做抽１張卡，並且此角色在本回合中，生產能源+  。\n 選擇對手前線１張BP3500或以下的角色返回手牌。",
+    "effectHtml": "主起動  休息 將自己場上１張能源需求３或以下的角色放置到自己牌庫下面。如這樣做抽１張卡，並且此角色在本回合中，生產能源+ <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_circle_blue.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_color.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 選擇對手前線１張BP3500或以下的角色返回手牌。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "魯鐸象徵（Symboli Rudolf）<br>特徵：生徒會",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-047",
+    "source": "Rugia sync",
+    "variants": [
+      "R"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
     "id": "UA59BT/UPD-1-048",
     "name": "魯鐸象徵（Symboli Rudolf）\n特徵：生徒會 〈魯鐸象徵〉",
-    "rarity": "SR★★",
+    "rarity": "SR",
     "effect": "登場時  從自己手牌選擇任意張數不同原能源需求、AP消耗１、沒有  的藍色角色卡，以休息狀態在自己場上的空位登場，並且自己場上角色合計是７張或以下。選擇自己場上最多１張角色被激活。\n 將此卡加入手牌，或在滿足能源需求的情況下進行突襲。",
     "effectHtml": "登場時  從自己手牌選擇任意張數不同原能源需求、AP消耗１、沒有 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_raid.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 的藍色角色卡，以休息狀態在自己場上的空位登場，並且自己場上角色合計是７張或以下。選擇自己場上最多１張角色被激活。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_raid.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將此卡加入手牌，或在滿足能源需求的情況下進行突襲。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
     "nameHtml": "魯鐸象徵（Symboli Rudolf）<br>特徵：生徒會 〈魯鐸象徵〉",
     "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-048",
     "source": "Rugia sync",
     "variants": [
+      "SR",
       "SR★★"
     ],
     "traits": [
@@ -142543,6 +143419,118 @@
     ]
   },
   {
+    "id": "UA59BT/UPD-1-050",
+    "name": "勝利獎券（Winning Ticket）\n特徵：BNW",
+    "rarity": "C★",
+    "effect": "此角色的同一戰線擁有〈琵琶晨光〉及〈成田大進〉的情況下，此角色獲得「此角色不會被BP3000或以下的角色阻擋。」及「此角色不會被BP4000或以上的角色阻擋。」。\n 主起動  在能源線的情況  將此角色移動到前線。\n 選擇自己場上１張角色被激活，並且本回合中，BP+3000。",
+    "effectHtml": "此角色的同一戰線擁有〈琵琶晨光〉及〈成田大進〉的情況下，此角色獲得「此角色不會被BP3000或以下的角色阻擋。」及「此角色不會被BP4000或以上的角色阻擋。」。<br> 主起動  在能源線的情況 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_turn1.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將此角色移動到前線。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_active.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 選擇自己場上１張角色被激活，並且本回合中，BP+3000。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "勝利獎券（Winning Ticket）<br>特徵：BNW",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-050",
+    "source": "Rugia sync",
+    "variants": [
+      "C★"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA59BT/UPD-1-051",
+    "name": "成田大進\n特徵：BNW",
+    "rarity": "C★",
+    "effect": "此角色不會被BP4000或以上的角色阻擋。\n 主起動  在能源線的情況  將此角色移動到前線。",
+    "effectHtml": "此角色不會被BP4000或以上的角色阻擋。<br> 主起動  在能源線的情況 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_turn1.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將此角色移動到前線。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "成田大進<br>特徵：BNW",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-051",
+    "source": "Rugia sync",
+    "variants": [
+      "C★"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA59BT/UPD-1-052",
+    "name": "琵琶晨光\n特徵：BNW",
+    "rarity": "U★",
+    "effect": "自己回合中  本回合中，自己或對手場上的角色在移動階段以外移動過的情況下，此角色獲得「此角色不會被BP3000或以下的角色阻擋。」。\n 抽１張卡。",
+    "effectHtml": "自己回合中  本回合中，自己或對手場上的角色在移動階段以外移動過的情況下，此角色獲得「此角色不會被BP3000或以下的角色阻擋。」。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_draw.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "琵琶晨光<br>特徵：BNW",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-052",
+    "source": "Rugia sync",
+    "variants": [
+      "U★"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA59BT/UPD-1-053",
+    "name": "目白雅丹（Mejiro Ardan）\n特徵：目白家",
+    "rarity": "R★",
+    "effect": "登場時  從自己牌庫上面查看３張卡，將最多１張［特徵：目白家］公開並加入手牌，將餘下的卡放置到場外，或以任意順序放置到牌庫下面。有加入手牌的情況下，將自己１張手牌放置到場外。\n 選擇對手前線１張BP3500或以下的角色返回手牌。",
+    "effectHtml": "登場時  從自己牌庫上面查看３張卡，將最多１張［特徵：目白家］公開並加入手牌，將餘下的卡放置到場外，或以任意順序放置到牌庫下面。有加入手牌的情況下，將自己１張手牌放置到場外。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_color.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 選擇對手前線１張BP3500或以下的角色返回手牌。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "目白雅丹（Mejiro Ardan）<br>特徵：目白家",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-053",
+    "source": "Rugia sync",
+    "variants": [
+      "R★"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA59BT/UPD-1-054",
+    "name": "目白多伯（Mejiro Dober）\n特徵：目白家",
+    "rarity": "C★",
+    "effect": "退場時  自己場上的卡沒有「目白家」以外特徵的情況下，抽１張卡。\n 抽１張卡。",
+    "effectHtml": "退場時  自己場上的卡沒有「目白家」以外特徵的情況下，抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_draw.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "目白多伯（Mejiro Dober）<br>特徵：目白家",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-054",
+    "source": "Rugia sync",
+    "variants": [
+      "C★"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA59BT/UPD-1-055",
+    "name": "目白善信（Mejiro Palmer）\n特徵：目白家",
+    "rarity": "C★",
+    "effect": "登場時  可將此角色退場。如這樣做，抽２張卡。",
+    "effectHtml": "登場時  可將此角色退場。如這樣做，抽２張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "目白善信（Mejiro Palmer）<br>特徵：目白家",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-055",
+    "source": "Rugia sync",
+    "variants": [
+      "C★"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA59BT/UPD-1-056",
+    "name": "目白光明（Mejiro Bright）\n特徵：目白家",
+    "rarity": "U★",
+    "effect": "自己手牌是５張或以下的情況下，此角色的BP-2000。\n 登場時  可支付１AP。如這樣做，此角色被激活，並且抽２張卡，然後將自己１張手牌放置到場外，或放置到自己牌庫下面。\n 攻擊時  此角色在自己下回合開始為止，獲得  。選擇自己場上最多１張角色，本回合中，BP+1000。\n 將此卡加入手牌。",
+    "effectHtml": "自己手牌是５張或以下的情況下，此角色的BP-2000。<br> 登場時  可支付１AP。如這樣做，此角色被激活，並且抽２張卡，然後將自己１張手牌放置到場外，或放置到自己牌庫下面。<br> 攻擊時  此角色在自己下回合開始為止，獲得 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/keyword_impact_nullify.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 。選擇自己場上最多１張角色，本回合中，BP+1000。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_get.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將此卡加入手牌。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "目白光明（Mejiro Bright）<br>特徵：目白家",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-056",
+    "source": "Rugia sync",
+    "variants": [
+      "U★"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
     "id": "UA59BT/UPD-1-058",
     "name": "目白麥昆（Mejiro McQueen）\n特徵：目白家",
     "rarity": "U★",
@@ -142553,6 +143541,22 @@
     "source": "Rugia sync",
     "variants": [
       "U★"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA59BT/UPD-1-059",
+    "name": "目白麥昆（Mejiro McQueen）\n特徵：目白家",
+    "rarity": "R★",
+    "effect": "自己手牌是５張或以下的情況下，此角色的BP-2000。\n 登場時  自己場上的卡沒有「目白家」以外特徵的情況下，從自己牌庫下面查看３張卡，將最多１張卡加入手牌，將餘下的卡以任意順序放置到牌庫下面。",
+    "effectHtml": "自己手牌是５張或以下的情況下，此角色的BP-2000。<br> 登場時  自己場上的卡沒有「目白家」以外特徵的情況下，從自己牌庫下面查看３張卡，將最多１張卡加入手牌，將餘下的卡以任意順序放置到牌庫下面。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "目白麥昆（Mejiro McQueen）<br>特徵：目白家",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-059",
+    "source": "Rugia sync",
+    "variants": [
+      "R★"
     ],
     "traits": [
       "▼"
@@ -142576,6 +143580,38 @@
     ]
   },
   {
+    "id": "UA59BT/UPD-1-061",
+    "name": "目白韋仁（Mejiro Ryan）\n特徵：目白家",
+    "rarity": "C★",
+    "effect": "主起動  休息  此角色在本回合中，生產能源+  並獲得「主階段結束時，將此角色退場。」",
+    "effectHtml": "主起動  休息 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_turn1.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 此角色在本回合中，生產能源+ <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_circle_blue.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 並獲得「主階段結束時，將此角色退場。」<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "目白韋仁（Mejiro Ryan）<br>特徵：目白家",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-061",
+    "source": "Rugia sync",
+    "variants": [
+      "C★"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA59BT/UPD-1-067",
+    "name": "夢想就是要大聲講出來！",
+    "rarity": "C",
+    "effect": "將自己牌庫下面１張卡公開並『加入手牌』。被公開的卡是AP消耗１的藍色〈東海帝王〉的情況下，可改為『以休息狀態在自己場上登場，並且該角色在本回合中，BP+1000。』。\n 選擇自己場上１張角色被激活，並且本回合中，BP+3000。",
+    "effectHtml": "將自己牌庫下面１張卡公開並『加入手牌』。被公開的卡是AP消耗１的藍色〈東海帝王〉的情況下，可改為『以休息狀態在自己場上登場，並且該角色在本回合中，BP+1000。』。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_active.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 選擇自己場上１張角色被激活，並且本回合中，BP+3000。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "夢想就是要大聲講出來！",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-067",
+    "source": "Rugia sync",
+    "variants": [
+      "C"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
     "id": "UA59BT/UPD-1-068",
     "name": "愛麗速子（Agnes Tachyon）",
     "rarity": "R★★",
@@ -142586,6 +143622,38 @@
     "source": "Rugia sync",
     "variants": [
       "R★★"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA59BT/UPD-1-071",
+    "name": "伏特加（Vodka） 〈伏特加〉",
+    "rarity": "U",
+    "effect": "登場時  從自己牌庫上面查看５張卡，將最多１張角色卡公開並加入手牌，將餘下的卡以任意順序放置到牌庫下面。從自己手牌選擇最多１張能源需求２或以下及AP消耗１的綠色角色卡，以休息狀態在自己場上登場。\n 將此卡加入手牌。",
+    "effectHtml": "登場時  從自己牌庫上面查看５張卡，將最多１張角色卡公開並加入手牌，將餘下的卡以任意順序放置到牌庫下面。從自己手牌選擇最多１張能源需求２或以下及AP消耗１的綠色角色卡，以休息狀態在自己場上登場。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_get.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將此卡加入手牌。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "伏特加（Vodka） 〈伏特加〉",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-071",
+    "source": "Rugia sync",
+    "variants": [
+      "U"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA59BT/UPD-1-072",
+    "name": "伏特加（Vodka）",
+    "rarity": "R",
+    "effect": "本回合中，自己上一張從手牌使用的卡是能源需求３或以上的〈大和赤驥〉的情況下，手牌上此卡的AP消耗-1。\n 從自己手牌選擇１張能源需求２或以下及AP消耗１的綠色角色卡，以激活狀態在自己場上登場。",
+    "effectHtml": "本回合中，自己上一張從手牌使用的卡是能源需求３或以上的〈大和赤驥〉的情況下，手牌上此卡的AP消耗-1。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_color.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 從自己手牌選擇１張能源需求２或以下及AP消耗１的綠色角色卡，以激活狀態在自己場上登場。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "伏特加（Vodka）",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-072",
+    "source": "Rugia sync",
+    "variants": [
+      "R"
     ],
     "traits": [
       "▼"
@@ -142660,8 +143728,8 @@
     "id": "UA59BT/UPD-1-077",
     "name": "黃金船（Gold Ship）",
     "rarity": "U★",
-    "effect": "登場時  抽１張卡，然後將自己１張手牌放置到場外。\n 主起動  在能源線的情況 休息 將１張手牌放置到場外  將自己能源線任意張數的？角色移動到前線。\n 選擇自己場上１張角色被激活，並且本回合中，BP+3000。",
-    "effectHtml": "登場時  抽１張卡，然後將自己１張手牌放置到場外。<br> 主起動  在能源線的情況 休息 將１張手牌放置到場外 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_turn1.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將自己能源線任意張數的？角色移動到前線。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_active.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 選擇自己場上１張角色被激活，並且本回合中，BP+3000。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "effect": "登場時  抽１張卡，然後將自己１張手牌放置到場外。\n 主起動  在能源線的情況 休息 將１張手牌放置到場外  將自己能源線任意張數的其他角色移動到前線。\n 選擇自己場上１張角色被激活，並且本回合中，BP+3000。",
+    "effectHtml": "登場時  抽１張卡，然後將自己１張手牌放置到場外。<br> 主起動  在能源線的情況 休息 將１張手牌放置到場外 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_turn1.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將自己能源線任意張數的其他角色移動到前線。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_active.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 選擇自己場上１張角色被激活，並且本回合中，BP+3000。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
     "nameHtml": "黃金船（Gold Ship）",
     "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-077",
     "source": "Rugia sync",
@@ -142789,6 +143857,38 @@
     ]
   },
   {
+    "id": "UA59BT/UPD-1-090",
+    "name": "大和赤驥（Daiwa Scarlet） 〈大和赤驥〉",
+    "rarity": "U",
+    "effect": "(與此角色戰鬥的角色，在本次戰鬥中失去衝擊)\n登場時  本回合中，自己上一張從手牌使用的卡是〈伏特加〉的情況下，抽１張卡。\n 攻擊時  自己場上全部角色，本回合中，BP+1000。\n 將此卡加入手牌。",
+    "effectHtml": "<img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/keyword_impact_nullify.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> (與此角色戰鬥的角色，在本次戰鬥中失去衝擊)<br>登場時  本回合中，自己上一張從手牌使用的卡是〈伏特加〉的情況下，抽１張卡。<br> 攻擊時  自己場上全部角色，本回合中，BP+1000。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_get.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將此卡加入手牌。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "大和赤驥（Daiwa Scarlet） 〈大和赤驥〉",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-090",
+    "source": "Rugia sync",
+    "variants": [
+      "U"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA59BT/UPD-1-091",
+    "name": "大和赤驥（Daiwa Scarlet）",
+    "rarity": "R",
+    "effect": "登場時  本回合中，自己上一張從手牌使用的卡是〈伏特加〉的情況下，抽１張卡。\n 抽１張卡。",
+    "effectHtml": "登場時  本回合中，自己上一張從手牌使用的卡是〈伏特加〉的情況下，抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_draw.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "大和赤驥（Daiwa Scarlet）",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-091",
+    "source": "Rugia sync",
+    "variants": [
+      "R"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
     "id": "UA59BT/UPD-1-092",
     "name": "大和赤驥（Daiwa Scarlet）",
     "rarity": "SR",
@@ -142816,6 +143916,38 @@
     "source": "Rugia sync",
     "variants": [
       "U★★"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA59BT/UPD-1-096",
+    "name": "異次元的逃亡者 『抽１張卡。選擇自己場上最多１張角色』，本回合中，給予「此角色不會被BP4000或以上的角色阻擋。」。自己的能源有７或以上的情況下，改為『抽２張卡。選擇自己場上最多２張角色』。",
+    "rarity": "C",
+    "effect": "抽１張卡。",
+    "effectHtml": "抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "異次元的逃亡者 『抽１張卡。選擇自己場上最多１張角色』，本回合中，給予「此角色不會被BP4000或以上的角色阻擋。」。自己的能源有７或以上的情況下，改為『抽２張卡。選擇自己場上最多２張角色』。",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-096",
+    "source": "Rugia sync",
+    "variants": [
+      "C"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA59BT/UPD-1-097",
+    "name": "最前方的景色我不會讓給別人…！",
+    "rarity": "U",
+    "effect": "選擇自己前線最多１張角色，移動到能源線。\n從自己場外選擇最多１張能源需求３或以下及AP消耗１的綠色〈無聲鈴鹿〉，以激活狀態在自己場上登場或進行突襲。自己前線沒有〈無聲鈴鹿〉以外的角色的情況下，選擇自己場上最多１張角色，本回合中，給予「此角色不會被BP4000或以上的角色阻擋。」。\n 選擇對手前線１張角色退場。",
+    "effectHtml": "選擇自己前線最多１張角色，移動到能源線。<br>從自己場外選擇最多１張能源需求３或以下及AP消耗１的綠色〈無聲鈴鹿〉，以激活狀態在自己場上登場或進行突襲。自己前線沒有〈無聲鈴鹿〉以外的角色的情況下，選擇自己場上最多１張角色，本回合中，給予「此角色不會被BP4000或以上的角色阻擋。」。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_special.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 選擇對手前線１張角色退場。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "最前方的景色我不會讓給別人…！",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-097",
+    "source": "Rugia sync",
+    "variants": [
+      "U"
     ],
     "traits": [
       "▼"
@@ -144256,7 +145388,7 @@
     "id": "UAPR/CGH-1-091",
     "name": "魯路修．蘭佩洛基\n特徵：阿什弗德學園",
     "rarity": "U",
-    "effect": "登場時  從自己牌庫上面查看７張卡，從中選擇最多１張［特徵：Pizza］公開並加入手牌，將餘下的卡以任意順序放置到自己牌庫下面。\n 選擇對手前線１張BP2500或以下的角色退場。\n UAPR/2023-AP01  \n\n入手方法：\nバンダイカードフェス2023 来場記念品等  UAPR/2023-AP02  \n\n入手方法：UNION ARENA -ユニオンレア争奪バトル- 参加記念品\n UAPR/2023-AP06  \n\n入手方法：UNION ARENA -ユニオンレア争奪バトル- 参加記念品\n UAPR/2024-AP01  \n\n入手方法：3on3 -ユニアリフェスティバル2024 in 兵庫- BEST16記念品 等\n UAPR/2024-AP02  \n\n入手方法：ガンスリンガーバトル -ユニアリフェスティバル2024 in 兵庫- A賞記念品 等\n UAPR/2024-AP03  \n\n入手方法：伊織もえ祭 -ユニアリアップ！3on3の陣- 参加記念品\n UAPR/2024-AP04  \n\n入手方法：伊織もえ祭 -ユニアリアップ！ 3on3 in Autumn-\n UAPR/2025-AP01  \n\n入手方法：ユニチケゲットバトル 2nd Anniversary特別版 參加記念品\n UAPR/2025-AP02  \n\n入手方法：「ユニフェス2025 in東京」上位記念品\n UAPR/2025-AP03  \n\n入手方法：「ユニフェス2025 in福岡」A賞記念品\n UAPR/2025-AP04  \n\n入手方法：Grand Asia Open 決賽 優勝記念品\n UAPR/2025-AP05  \n\n入手方法：Grand Asia Open 決賽 第二名記念品\n UAPR/2025-AP06  \n\n入手方法：Grand Asia Open 決賽 第三名記念品\n UAPR/2025-AP07  \n\n入手方法：Grand Asia Open 決賽 第四～八名記念品\n UAPR/2025-AP08  \n\n入手方法：「塩島弾杯 -3on3-」参加記念品\n UAPR/2025-AP09  \n\n入手方法：2.5周年記念 伊織もえ祭 参加記念品\n UAPR/2026-AP01  \n\n入手方法：「ユニチケゲットバトル 3rd Anniversary特別版」參加記念品\n UAPR/2026-AP02  \n\n入手方法：「3on3 -ユニアリフェスティバル26-27 in 幕張-」BEST16記念品\n UAPR/2026-AP03  \n\n入手方法：\nCHAMPIONSHIP2026 店舖予選 參加記念品  UAPR/2026-AP04  \n\n入手方法：「マッチングバトル -ユニアリフェスティバル26-27 in 幕張-」12戰記念品\n UAPR/2026-AP06  \n\n入手方法：\n塩島弾杯 -3on3- 參加記念品 等  UAPR/2026-AP07  \n\n入手方法：3.5周年記念 伊織もえ祭 參加記念品\n UAPR/AND-AP01  \n\n入手方法：最強ジャンプ2024年9月特大號 付錄\n UAPR/AOT-P-001 (PR)  \n進擊的巨人\n\n此卡的顏色及能源需求也被視為全部顏色。\n選擇自己最多２張AP卡被激活。\n 自己沒有生命值的情況下，將自己牌庫上面１張卡放置到自己的生命值區。\n UAPR/ARK-P-001 (PR)  \n明日方舟\n\n此卡的顏色及能源需求也被視為全部顏色。\n選擇自己最多２張AP卡被激活。\n 自己沒有生命值的情況下，將自己牌庫上面１張卡放置到自己的生命值區。\n UAPR/ARK-P-002 (PR)  \n明日方舟\n\n此卡的顏色及能源需求也被視為全部顏色。\n選擇自己最多２張AP卡被激活。\n 自己沒有生命值的情況下，將自己牌庫上面１張卡放置到自己的生命值區。\n UAPR/BLC-AP01  \n\n入手方法：アクションポイントカードパック VOL.3\n UAPR/BLC-AP02  \n\n入手方法：最強ジャンプ2023年11月特大號 付錄\n UAPR/BLC-AP03  \n\n入手方法：ジャンプビクトリーカーニバル 2024 来場記念品\n UAPR/BLC-AP04  \n\n入手方法：ジャンプフェスタ2025 来場記念品\n UAPR/BLC-AP05  \n\n入手方法：「ジャンプビクトリーカーニバル 2026」来場記念品\n UAPR/BLK-AP01  \n\n入手方法：アクションポイントカードパック VOL.4\n UAPR/BLK-AP02  \n\n入手方法：「ブルーロック エゴイストフェスタ2023」来場者配布\n UAPR/BTR-AP01  \n\n入手方法：アクションポイントカードパック VOL.2\n UAPR/BTR-AP02  \n\n入手方法：アクションポイントカードパック VOL.3\n UAPR/BTR-AP03  \n\n入手方法：劇場版「僕とロボコ」 第2弾入場者プレゼント特別パック\n搜尋結果超過上限500個\n建議縮小搜尋範團",
+    "effect": "登場時  從自己牌庫上面查看７張卡，從中選擇最多１張［特徵：Pizza］公開並加入手牌，將餘下的卡以任意順序放置到自己牌庫下面。\n 選擇對手前線１張BP2500或以下的角色退場。\n UAPR/2023-AP01  \n\n入手方法：\nバンダイカードフェス2023 来場記念品等  UAPR/2023-AP02  \n\n入手方法：UNION ARENA -ユニオンレア争奪バトル- 参加記念品\n UAPR/2023-AP06  \n\n入手方法：UNION ARENA -ユニオンレア争奪バトル- 参加記念品\n UAPR/2024-AP01  \n\n入手方法：3on3 -ユニアリフェスティバル2024 in 兵庫- BEST16記念品 等\n UAPR/2024-AP02  \n\n入手方法：ガンスリンガーバトル -ユニアリフェスティバル2024 in 兵庫- A賞記念品 等\n UAPR/2024-AP03  \n\n入手方法：伊織もえ祭 -ユニアリアップ！3on3の陣- 参加記念品\n UAPR/2024-AP04  \n\n入手方法：伊織もえ祭 -ユニアリアップ！ 3on3 in Autumn-\n UAPR/2025-AP01  \n\n入手方法：ユニチケゲットバトル 2nd Anniversary特別版 參加記念品\n UAPR/2025-AP02  \n\n入手方法：「ユニフェス2025 in東京」上位記念品\n UAPR/2025-AP03  \n\n入手方法：「ユニフェス2025 in福岡」A賞記念品\n UAPR/2025-AP04  \n\n入手方法：Grand Asia Open 決賽 優勝記念品\n UAPR/2025-AP05  \n\n入手方法：Grand Asia Open 決賽 第二名記念品\n UAPR/2025-AP06  \n\n入手方法：Grand Asia Open 決賽 第三名記念品\n UAPR/2025-AP07  \n\n入手方法：Grand Asia Open 決賽 第四～八名記念品\n UAPR/2025-AP08  \n\n入手方法：「塩島弾杯 -3on3-」参加記念品\n UAPR/2025-AP09  \n\n入手方法：2.5周年記念 伊織もえ祭 参加記念品\n UAPR/2026-AP01  \n\n入手方法：「ユニチケゲットバトル 3rd Anniversary特別版」參加記念品\n UAPR/2026-AP02  \n\n入手方法：「3on3 -ユニアリフェスティバル26-27 in 幕張-」BEST16記念品\n UAPR/2026-AP03  \n\n入手方法：\nCHAMPIONSHIP2026 店舖予選 參加記念品  UAPR/2026-AP04  \n\n入手方法：「マッチングバトル -ユニアリフェスティバル26-27 in 幕張-」12戰記念品\n UAPR/2026-AP06  \n\n入手方法：\n塩島弾杯 -3on3- 參加記念品 等  UAPR/2026-AP07  \n\n入手方法：3.5周年記念 伊織もえ祭 參加記念品\n UAPR/AND-AP01  \n\n入手方法：最強ジャンプ2024年9月特大號 付錄\n UAPR/AOT-P-001 (PR)  \n進擊的巨人\n\n此卡的顏色及能源需求也被視為全部顏色。\n選擇自己最多２張AP卡被激活。\n 自己沒有生命值的情況下，將自己牌庫上面１張卡放置到自己的生命值區。\n UAPR/ARK-P-001 (PR)  \n明日方舟\n\n此卡的顏色及能源需求也被視為全部顏色。\n選擇自己最多２張AP卡被激活。\n 自己沒有生命值的情況下，將自己牌庫上面１張卡放置到自己的生命值區。\n UAPR/ARK-P-002 (PR)  \n明日方舟\n\n此卡的顏色及能源需求也被視為全部顏色。\n選擇自己最多２張AP卡被激活。\n 自己沒有生命值的情況下，將自己牌庫上面１張卡放置到自己的生命值區。\n UAPR/BLC-AP01  \n\n入手方法：アクションポイントカードパック VOL.3\n UAPR/BLC-AP02  \n\n入手方法：最強ジャンプ2023年11月特大號 付錄\n UAPR/BLC-AP03  \n\n入手方法：ジャンプビクトリーカーニバル 2024 来場記念品\n UAPR/BLC-AP04  \n\n入手方法：ジャンプフェスタ2025 来場記念品\n UAPR/BLC-AP05  \n\n入手方法：「ジャンプビクトリーカーニバル 2026」来場記念品\n UAPR/BLK-AP01  \n\n入手方法：アクションポイントカードパック VOL.4\n搜尋結果超過上限500個\n建議縮小搜尋範團",
     "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=CGH-1-091",
     "source": "Rugia sync",
     "variants": [
@@ -144265,7 +145397,7 @@
     "traits": [
       "▼"
     ],
-    "effectHtml": "登場時  從自己牌庫上面查看７張卡，從中選擇最多１張［特徵：Pizza］公開並加入手牌，將餘下的卡以任意順序放置到自己牌庫下面。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_color.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 選擇對手前線１張BP2500或以下的角色退場。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2023-AP01 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：<br>バンダイカードフェス2023 来場記念品等 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2023-AP02 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：UNION ARENA -ユニオンレア争奪バトル- 参加記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2023-AP06 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：UNION ARENA -ユニオンレア争奪バトル- 参加記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2024-AP01 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：3on3 -ユニアリフェスティバル2024 in 兵庫- BEST16記念品 等<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2024-AP02 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：ガンスリンガーバトル -ユニアリフェスティバル2024 in 兵庫- A賞記念品 等<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2024-AP03 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：伊織もえ祭 -ユニアリアップ！3on3の陣- 参加記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2024-AP04 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：伊織もえ祭 -ユニアリアップ！ 3on3 in Autumn-<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP01 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：ユニチケゲットバトル 2nd Anniversary特別版 參加記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP02 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：「ユニフェス2025 in東京」上位記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP03 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：「ユニフェス2025 in福岡」A賞記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP04 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：Grand Asia Open 決賽 優勝記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP05 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：Grand Asia Open 決賽 第二名記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP06 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：Grand Asia Open 決賽 第三名記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP07 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：Grand Asia Open 決賽 第四～八名記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP08 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：「塩島弾杯 -3on3-」参加記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP09 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：2.5周年記念 伊織もえ祭 参加記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2026-AP01 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：「ユニチケゲットバトル 3rd Anniversary特別版」參加記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2026-AP02 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：「3on3 -ユニアリフェスティバル26-27 in 幕張-」BEST16記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2026-AP03 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：<br>CHAMPIONSHIP2026 店舖予選 參加記念品 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2026-AP04 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：「マッチングバトル -ユニアリフェスティバル26-27 in 幕張-」12戰記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2026-AP06 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：<br>塩島弾杯 -3on3- 參加記念品 等 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2026-AP07 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：3.5周年記念 伊織もえ祭 參加記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/AND-AP01 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：最強ジャンプ2024年9月特大號 付錄<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/AOT-P-001 (PR) <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br>進擊的巨人<br><br>此卡的顏色及能源需求也被視為全部顏色。<br>選擇自己最多２張AP卡被激活。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_final.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 自己沒有生命值的情況下，將自己牌庫上面１張卡放置到自己的生命值區。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/ARK-P-001 (PR) <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br>明日方舟<br><br>此卡的顏色及能源需求也被視為全部顏色。<br>選擇自己最多２張AP卡被激活。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_final.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 自己沒有生命值的情況下，將自己牌庫上面１張卡放置到自己的生命值區。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/ARK-P-002 (PR) <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br>明日方舟<br><br>此卡的顏色及能源需求也被視為全部顏色。<br>選擇自己最多２張AP卡被激活。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_final.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 自己沒有生命值的情況下，將自己牌庫上面１張卡放置到自己的生命值區。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/BLC-AP01 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：アクションポイントカードパック VOL.3<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/BLC-AP02 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：最強ジャンプ2023年11月特大號 付錄<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/BLC-AP03 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：ジャンプビクトリーカーニバル 2024 来場記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/BLC-AP04 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：ジャンプフェスタ2025 来場記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/BLC-AP05 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：「ジャンプビクトリーカーニバル 2026」来場記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/BLK-AP01 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：アクションポイントカードパック VOL.4<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/BLK-AP02 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：「ブルーロック エゴイストフェスタ2023」来場者配布<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/BTR-AP01 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：アクションポイントカードパック VOL.2<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/BTR-AP02 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：アクションポイントカードパック VOL.3<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/BTR-AP03 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：劇場版「僕とロボコ」 第2弾入場者プレゼント特別パック<br>搜尋結果超過上限500個<br>建議縮小搜尋範團",
+    "effectHtml": "登場時  從自己牌庫上面查看７張卡，從中選擇最多１張［特徵：Pizza］公開並加入手牌，將餘下的卡以任意順序放置到自己牌庫下面。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_color.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 選擇對手前線１張BP2500或以下的角色退場。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2023-AP01 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：<br>バンダイカードフェス2023 来場記念品等 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2023-AP02 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：UNION ARENA -ユニオンレア争奪バトル- 参加記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2023-AP06 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：UNION ARENA -ユニオンレア争奪バトル- 参加記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2024-AP01 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：3on3 -ユニアリフェスティバル2024 in 兵庫- BEST16記念品 等<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2024-AP02 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：ガンスリンガーバトル -ユニアリフェスティバル2024 in 兵庫- A賞記念品 等<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2024-AP03 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：伊織もえ祭 -ユニアリアップ！3on3の陣- 参加記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2024-AP04 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：伊織もえ祭 -ユニアリアップ！ 3on3 in Autumn-<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP01 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：ユニチケゲットバトル 2nd Anniversary特別版 參加記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP02 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：「ユニフェス2025 in東京」上位記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP03 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：「ユニフェス2025 in福岡」A賞記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP04 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：Grand Asia Open 決賽 優勝記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP05 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：Grand Asia Open 決賽 第二名記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP06 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：Grand Asia Open 決賽 第三名記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP07 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：Grand Asia Open 決賽 第四～八名記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP08 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：「塩島弾杯 -3on3-」参加記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2025-AP09 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：2.5周年記念 伊織もえ祭 参加記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2026-AP01 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：「ユニチケゲットバトル 3rd Anniversary特別版」參加記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2026-AP02 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：「3on3 -ユニアリフェスティバル26-27 in 幕張-」BEST16記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2026-AP03 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：<br>CHAMPIONSHIP2026 店舖予選 參加記念品 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2026-AP04 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：「マッチングバトル -ユニアリフェスティバル26-27 in 幕張-」12戰記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2026-AP06 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：<br>塩島弾杯 -3on3- 參加記念品 等 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/2026-AP07 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：3.5周年記念 伊織もえ祭 參加記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/AND-AP01 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：最強ジャンプ2024年9月特大號 付錄<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/AOT-P-001 (PR) <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br>進擊的巨人<br><br>此卡的顏色及能源需求也被視為全部顏色。<br>選擇自己最多２張AP卡被激活。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_final.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 自己沒有生命值的情況下，將自己牌庫上面１張卡放置到自己的生命值區。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/ARK-P-001 (PR) <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br>明日方舟<br><br>此卡的顏色及能源需求也被視為全部顏色。<br>選擇自己最多２張AP卡被激活。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_final.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 自己沒有生命值的情況下，將自己牌庫上面１張卡放置到自己的生命值區。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/ARK-P-002 (PR) <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br>明日方舟<br><br>此卡的顏色及能源需求也被視為全部顏色。<br>選擇自己最多２張AP卡被激活。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_final.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 自己沒有生命值的情況下，將自己牌庫上面１張卡放置到自己的生命值區。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/BLC-AP01 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：アクションポイントカードパック VOL.3<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/BLC-AP02 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：最強ジャンプ2023年11月特大號 付錄<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/BLC-AP03 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：ジャンプビクトリーカーニバル 2024 来場記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/BLC-AP04 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：ジャンプフェスタ2025 来場記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/BLC-AP05 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：「ジャンプビクトリーカーニバル 2026」来場記念品<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> UAPR/BLK-AP01 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/magnifier.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/download.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"><br><br>入手方法：アクションポイントカードパック VOL.4<br>搜尋結果超過上限500個<br>建議縮小搜尋範團",
     "nameHtml": "魯路修．蘭佩洛基<br>特徵：阿什弗德學園"
   },
   {
@@ -145550,6 +146682,18 @@
     ],
     "effectHtml": "登場時  從自己牌庫上面查看２張卡，將最多１張卡加入手牌，將餘下的卡放置到場外。<br> 攻擊時  可將自己１張手牌放置到場外。如這樣做，將此角色１張突襲源的卡，以休息狀態在自己場上登場。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_raid.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將此卡加入手牌，或在滿足能源需求的情況下進行突襲。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
     "nameHtml": "島村 卯月<br>特徵：new generations／拜託了！灰姑娘 〈島村 卯月〉"
+  },
+  {
+    "id": "UAPR/IMC-1-102",
+    "name": "澀谷 凛\n特徵：new generations／拜託了！灰姑娘 〈澀谷 凛〉",
+    "effect": "登場時  此角色在本回合中，獲得  (進行攻擊並戰鬥勝利時，對手玩家受到１點傷害)。選擇對手前線最多１張BP少於或等於『自己場上原BP4000或以上的其他［特徵：new generations］的張數x1000』的角色退場。\n 將此卡加入手牌，或在滿足能源需求的情況下進行突襲。",
+    "effectHtml": "登場時  此角色在本回合中，獲得 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/keyword_impact1.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> (進行攻擊並戰鬥勝利時，對手玩家受到１點傷害)。選擇對手前線最多１張BP少於或等於『自己場上原BP4000或以上的其他［特徵：new generations］的張數x1000』的角色退場。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_raid.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將此卡加入手牌，或在滿足能源需求的情況下進行突襲。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "澀谷 凛<br>特徵：new generations／拜託了！灰姑娘 〈澀谷 凛〉",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=IMC-1-102",
+    "source": "Rugia sync",
+    "traits": [
+      "▼"
+    ]
   },
   {
     "id": "UAPR/IMC-1-104",
@@ -148610,6 +149754,22 @@
     ],
     "effectHtml": "抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
     "nameHtml": "陽子<br>特徵：大紅蓮團"
+  },
+  {
+    "id": "UAPR/UPD-1-085",
+    "name": "特別週（Special Week）",
+    "rarity": "UR",
+    "effect": "此角色可從能源線進行攻擊。\n 登場時  在能源線的情況 自己的能源是７或以上的情況下，此角色被激活。\n 攻擊時  在能源線的情況 選擇自己前線１張能源需求３或以下的角色，可與此角色調換位置。沒有調換的情況下，將此角色移動到前線。\n 將此卡加入手牌。",
+    "effectHtml": "此角色可從能源線進行攻擊。<br> 登場時  在能源線的情況 自己的能源是７或以上的情況下，此角色被激活。<br> 攻擊時  在能源線的情況 選擇自己前線１張能源需求３或以下的角色，可與此角色調換位置。沒有調換的情況下，將此角色移動到前線。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_get.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將此卡加入手牌。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "特別週（Special Week）",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-085",
+    "source": "Rugia sync",
+    "variants": [
+      "UR"
+    ],
+    "traits": [
+      "▼"
+    ]
   },
   {
     "id": "UAPR/WBK-1-022",
