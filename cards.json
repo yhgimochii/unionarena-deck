@@ -143092,7 +143092,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-002",
@@ -143108,7 +143114,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-003",
@@ -143124,7 +143134,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-004",
@@ -143140,7 +143156,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500
   },
   {
     "id": "UA59BT/UPD-1-005",
@@ -143156,7 +143177,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000
   },
   {
     "id": "UA59BT/UPD-1-006",
@@ -143173,7 +143199,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA59BT/UPD-1-007",
@@ -143189,7 +143221,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500
   },
   {
     "id": "UA59BT/UPD-1-008",
@@ -143206,7 +143243,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-009",
@@ -143223,7 +143264,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-010",
@@ -143240,7 +143285,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000
   },
   {
     "id": "UA59BT/UPD-1-011",
@@ -143256,7 +143306,10 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-012",
@@ -143272,7 +143325,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000
   },
   {
     "id": "UA59BT/UPD-1-013",
@@ -143288,7 +143346,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[COLOR] Choose one character on your opponent's front line and switch it to resting. It will remain set to resting the next time it would be switched to active."
   },
   {
     "id": "UA59BT/UPD-1-014",
@@ -143305,7 +143369,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA59BT/UPD-1-015",
@@ -143322,7 +143392,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-016",
@@ -143338,7 +143412,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 500
   },
   {
     "id": "UA59BT/UPD-1-017",
@@ -143355,7 +143434,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 500,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA59BT/UPD-1-018",
@@ -143372,7 +143457,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 6,
+    "ap": 2,
+    "type": "角色",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-019",
@@ -143388,7 +143478,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 5,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-020",
@@ -143404,7 +143500,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000
   },
   {
     "id": "UA59BT/UPD-1-021",
@@ -143421,7 +143522,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-022",
@@ -143438,7 +143545,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA59BT/UPD-1-023",
@@ -143455,7 +143567,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-024",
@@ -143471,7 +143588,10 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-025",
@@ -143487,7 +143607,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[COLOR] Choose one character on your opponent's front line and switch it to resting. It will remain set to resting the next time it would be switched to active."
   },
   {
     "id": "UA59BT/UPD-1-026",
@@ -143504,7 +143630,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-027",
@@ -143521,7 +143653,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 5,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA59BT/UPD-1-028",
@@ -143536,8 +143673,11 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Mejiro Family"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1000
   },
   {
     "id": "UA59BT/UPD-1-029",
@@ -143553,7 +143693,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[FINAL] If you have 0 life, place the top card of your deck into your life area."
   },
   {
     "id": "UA59BT/UPD-1-030",
@@ -143569,7 +143714,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 6,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA59BT/UPD-1-031",
@@ -143585,7 +143735,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 4,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[SPECIAL] Choose one character on your opponent's front line and sideline it."
   },
   {
     "id": "UA59BT/UPD-1-032",
@@ -143601,7 +143756,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 5,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[SPECIAL] Choose one character on your opponent's front line and sideline it."
   },
   {
     "id": "UA59BT/UPD-1-033",
@@ -143617,7 +143777,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 5,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-034",
@@ -143634,7 +143799,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-035",
@@ -143651,7 +143822,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-036",
@@ -143667,7 +143843,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-037",
@@ -143683,7 +143863,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 5,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000
   },
   {
     "id": "UA59BT/UPD-1-038",
@@ -143700,7 +143885,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-039",
@@ -143718,7 +143909,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 7,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA59BT/UPD-1-040",
@@ -143735,7 +143932,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-041",
@@ -143752,7 +143955,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500
   },
   {
     "id": "UA59BT/UPD-1-042",
@@ -143769,7 +143977,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-043",
@@ -143785,8 +143998,13 @@
       "R★★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Student Council"
+    ],
+    "energyColor": "Blue",
+    "energy": 5,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000
   },
   {
     "id": "UA59BT/UPD-1-044",
@@ -143801,8 +144019,12 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Student Council"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-045",
@@ -143817,8 +144039,14 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Student Council"
+    ],
+    "energyColor": "Blue",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-046",
@@ -143833,8 +144061,13 @@
       "U"
     ],
     "traits": [
-      "▼"
-    ]
+      "Student Council"
+    ],
+    "energyColor": "Blue",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500
   },
   {
     "id": "UA59BT/UPD-1-047",
@@ -143849,8 +144082,14 @@
       "R"
     ],
     "traits": [
-      "▼"
-    ]
+      "Student Council"
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000,
+    "trigger": "[COLOR] Choose one character with 3500 or less BP on your opponent's front line and return it to their hand."
   },
   {
     "id": "UA59BT/UPD-1-048",
@@ -143866,8 +144105,14 @@
       "SR★★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Student Council"
+    ],
+    "energyColor": "Blue",
+    "energy": 7,
+    "ap": 1,
+    "type": "角色",
+    "bp": 5000,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA59BT/UPD-1-049",
@@ -143883,8 +144128,14 @@
       "R★★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Student Council"
+    ],
+    "energyColor": "Blue",
+    "energy": 6,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-050",
@@ -143900,8 +144151,14 @@
       "C★"
     ],
     "traits": [
-      "▼"
-    ]
+      "BNW"
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-051",
@@ -143917,8 +144174,13 @@
       "C★"
     ],
     "traits": [
-      "▼"
-    ]
+      "BNW"
+    ],
+    "energyColor": "Blue",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000
   },
   {
     "id": "UA59BT/UPD-1-052",
@@ -143934,8 +144196,14 @@
       "U★"
     ],
     "traits": [
-      "▼"
-    ]
+      "BNW"
+    ],
+    "energyColor": "Blue",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-053",
@@ -143951,8 +144219,14 @@
       "R★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Mejiro Family"
+    ],
+    "energyColor": "Blue",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[COLOR] Choose one character with 3500 or less BP on your opponent's front line and return it to their hand."
   },
   {
     "id": "UA59BT/UPD-1-054",
@@ -143968,8 +144242,14 @@
       "C★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Mejiro Family"
+    ],
+    "energyColor": "Blue",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-055",
@@ -143985,8 +144265,11 @@
       "C★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Mejiro Family"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000
   },
   {
     "id": "UA59BT/UPD-1-056",
@@ -144002,8 +144285,13 @@
       "U★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Mejiro Family"
+    ],
+    "energyColor": "Blue",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA59BT/UPD-1-057",
@@ -144018,8 +144306,12 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Mejiro Family"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA59BT/UPD-1-058",
@@ -144035,8 +144327,13 @@
       "U★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Mejiro Family"
+    ],
+    "energyColor": "Blue",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-059",
@@ -144052,8 +144349,12 @@
       "R★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Mejiro Family"
+    ],
+    "energyColor": "Blue",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色"
   },
   {
     "id": "UA59BT/UPD-1-060",
@@ -144069,8 +144370,14 @@
       "SR★★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Mejiro Family"
+    ],
+    "energyColor": "Blue",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA59BT/UPD-1-061",
@@ -144086,8 +144393,11 @@
       "C★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Mejiro Family"
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1000
   },
   {
     "id": "UA59BT/UPD-1-062",
@@ -144103,7 +144413,10 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "場域",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-063",
@@ -144119,7 +144432,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-064",
@@ -144135,7 +144453,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[FINAL] If you have 0 life, place the top card of your deck into your life area."
   },
   {
     "id": "UA59BT/UPD-1-065",
@@ -144151,7 +144474,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 5,
+    "ap": 2,
+    "type": "事件",
+    "trigger": "[SPECIAL] Choose one character on your opponent's front line and sideline it."
   },
   {
     "id": "UA59BT/UPD-1-066",
@@ -144167,7 +144495,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 4,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[SPECIAL] Choose one character on your opponent's front line and sideline it."
   },
   {
     "id": "UA59BT/UPD-1-067",
@@ -144183,7 +144516,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 4,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-068",
@@ -144200,7 +144538,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-069",
@@ -144216,7 +144558,9 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色"
   },
   {
     "id": "UA59BT/UPD-1-070",
@@ -144232,7 +144576,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-071",
@@ -144248,7 +144598,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA59BT/UPD-1-072",
@@ -144264,7 +144620,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000,
+    "trigger": "[COLOR] Play one green character card with 2 or less required energy and 1 AP cost from your hand set to active onto your field."
   },
   {
     "id": "UA59BT/UPD-1-073",
@@ -144281,7 +144643,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 2,
+    "type": "角色",
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA59BT/UPD-1-074",
@@ -144298,7 +144665,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-075",
@@ -144315,7 +144688,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500
   },
   {
     "id": "UA59BT/UPD-1-076",
@@ -144332,7 +144710,10 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1000
   },
   {
     "id": "UA59BT/UPD-1-077",
@@ -144349,7 +144730,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-078",
@@ -144365,7 +144752,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-079",
@@ -144381,7 +144774,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-080",
@@ -144398,7 +144797,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[COLOR] Play one green character card with 2 or less required energy and 1 AP cost from your hand set to active onto your field."
   },
   {
     "id": "UA59BT/UPD-1-081",
@@ -144416,7 +144821,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA59BT/UPD-1-082",
@@ -144432,7 +144843,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA59BT/UPD-1-083",
@@ -144448,7 +144863,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500
   },
   {
     "id": "UA59BT/UPD-1-084",
@@ -144465,7 +144885,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色"
   },
   {
     "id": "UA59BT/UPD-1-085",
@@ -144483,7 +144907,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA59BT/UPD-1-086",
@@ -144500,7 +144930,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-087",
@@ -144517,7 +144951,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-088",
@@ -144533,7 +144972,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-089",
@@ -144549,7 +144992,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-090",
@@ -144565,7 +145014,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA59BT/UPD-1-091",
@@ -144581,7 +145035,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-092",
@@ -144598,7 +145058,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 2,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA59BT/UPD-1-093",
@@ -144615,7 +145081,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59BT/UPD-1-094",
@@ -144632,7 +145103,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-095",
@@ -144647,8 +145124,12 @@
       "C"
     ],
     "traits": [
-      "▼"
-    ]
+      "Student Council"
+    ],
+    "energyColor": "Green",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色"
   },
   {
     "id": "UA59BT/UPD-1-096",
@@ -144664,7 +145145,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-097",
@@ -144680,7 +145166,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 4,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[SPECIAL] Choose one character on your opponent's front line and sideline it."
   },
   {
     "id": "UA59BT/UPD-1-098",
@@ -144696,7 +145187,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 2,
+    "type": "事件",
+    "trigger": "[SPECIAL] Choose one character on your opponent's front line and sideline it."
   },
   {
     "id": "UA59BT/UPD-1-099",
@@ -144712,7 +145208,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[FINAL] If you have 0 life, place the top card of your deck into your life area."
   },
   {
     "id": "UA59BT/UPD-1-100",
@@ -144728,7 +145229,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59BT/UPD-1-AP01",
@@ -144738,7 +145244,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA59BT/UPD-1-AP02",
@@ -144748,7 +145255,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA59BT/UPD-1-AP03",
@@ -144758,7 +145266,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA59BT/UPD-1-AP04",
@@ -144768,7 +145277,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA59BT/UPD-1-AP05",
@@ -144778,7 +145288,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA59BT/UPD-1-AP06",
@@ -144788,7 +145299,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA59BT/UPD-1-AP07",
@@ -144798,7 +145310,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA59BT/UPD-1-AP08",
@@ -144808,7 +145321,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA59BT/UPD-1-AP09",
@@ -144818,7 +145332,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA59BT/UPD-1-AP10",
@@ -144828,7 +145343,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA59BT/UPD-1-AP11",
@@ -144838,7 +145354,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA59BT/UPD-1-AP12",
@@ -144848,7 +145365,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA59BT/UPD-1-AP13",
@@ -144858,7 +145376,8 @@
     "source": "Rugia sync",
     "traits": [
       "▼"
-    ]
+    ],
+    "type": "AP"
   },
   {
     "id": "UA59ST/UPD-1-074",
@@ -144874,7 +145393,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59ST/UPD-1-075",
@@ -144890,7 +145415,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500
   },
   {
     "id": "UA59ST/UPD-1-076",
@@ -144906,7 +145436,10 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1000
   },
   {
     "id": "UA59ST/UPD-1-078",
@@ -144922,7 +145455,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59ST/UPD-1-082",
@@ -144938,7 +145477,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA59ST/UPD-1-083",
@@ -144954,7 +145497,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500
   },
   {
     "id": "UA59ST/UPD-1-086",
@@ -144970,7 +145518,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59ST/UPD-1-087",
@@ -144986,7 +145538,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59ST/UPD-1-099",
@@ -145002,7 +145559,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[SPECIAL] If you have 0 life, place the top card of your deck into your life area."
   },
   {
     "id": "UA59ST/UPD-1-101",
@@ -145018,7 +145580,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 1500
   },
   {
     "id": "UA59ST/UPD-1-102",
@@ -145034,7 +145601,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 4,
+    "ap": 2,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA59ST/UPD-1-103",
@@ -145050,7 +145623,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59ST/UPD-1-104",
@@ -145066,7 +145645,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000
   },
   {
     "id": "UA59ST/UPD-1-105",
@@ -145082,7 +145666,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "trigger": "[Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn."
   },
   {
     "id": "UA59ST/UPD-1-106",
@@ -145098,7 +145687,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 5,
+    "ap": 1,
+    "type": "角色",
+    "bp": 4000,
+    "trigger": "[Raid] Add this card to your hand, or if you have the required energy, perform Raid with it."
   },
   {
     "id": "UA59ST/UPD-1-107",
@@ -145114,7 +145709,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2500,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59ST/UPD-1-108",
@@ -145130,7 +145731,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 3,
+    "ap": 1,
+    "type": "場域",
+    "trigger": "[Get] Add this card to your hand."
   },
   {
     "id": "UA59ST/UPD-1-109",
@@ -145146,7 +145752,12 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Green",
+    "energy": 4,
+    "ap": 1,
+    "type": "事件",
+    "trigger": "[SPECIAL] Choose one character on your opponent's front line and sideline it."
   },
   {
     "id": "UA59ST/UPD-1-110",
@@ -145163,7 +145774,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 2,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59ST/UPD-1-111",
@@ -145180,7 +145797,11 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Yellow",
+    "energy": 4,
+    "ap": 1,
+    "type": "角色"
   },
   {
     "id": "UA59ST/UPD-1-112",
@@ -145197,7 +145818,13 @@
     ],
     "traits": [
       "▼"
-    ]
+    ],
+    "energyColor": "Blue",
+    "energy": 1,
+    "ap": 1,
+    "type": "角色",
+    "bp": 2000,
+    "trigger": "[Draw] Draw a card."
   },
   {
     "id": "UA59ST/UPD-1-113",
@@ -145213,8 +145840,13 @@
       "R★"
     ],
     "traits": [
-      "▼"
-    ]
+      "Mejiro Family"
+    ],
+    "energyColor": "Blue",
+    "energy": 3,
+    "ap": 1,
+    "type": "角色",
+    "bp": 3000
   },
   {
     "id": "UA59ST/UPD-1-AP01",
@@ -145222,6 +145854,55 @@
     "nameHtml": "入手方法：<br>ウマ娘プリティーダービー【UA59ST】",
     "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=UPD-1-AP01",
     "source": "Rugia sync",
+    "traits": [
+      "▼"
+    ],
+    "type": "AP"
+  },
+  {
+    "id": "UA60BT/ICG-1-013",
+    "name": "東城 綾",
+    "rarity": "U★",
+    "effect": "登場時  抽１張卡，然後將自己１張手牌放置到場外。\n 抽１張卡。",
+    "effectHtml": "登場時  抽１張卡，然後將自己１張手牌放置到場外。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_draw.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 抽１張卡。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "東城 綾",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=ICG-1-013",
+    "source": "Rugia sync",
+    "variants": [
+      "U★"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA60BT/ICG-1-014",
+    "name": "東城 綾",
+    "rarity": "U",
+    "effect": "登場時  可將自己移除區１張或以上的卡放置到場外。如這樣做，從自己場外選擇最多１張能源需求「少於或等於被放置到場外的卡的張數」，並且沒有  的角色卡加入手牌。",
+    "effectHtml": "登場時  可將自己移除區１張或以上的卡放置到場外。如這樣做，從自己場外選擇最多１張能源需求「少於或等於被放置到場外的卡的張數」，並且沒有 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_raid.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 的角色卡加入手牌。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/backward.jpg\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "東城 綾",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=ICG-1-014",
+    "source": "Rugia sync",
+    "variants": [
+      "U"
+    ],
+    "traits": [
+      "▼"
+    ]
+  },
+  {
+    "id": "UA60BT/ICG-1-016",
+    "name": "東城 綾 〈東城 綾〉",
+    "rarity": "SR",
+    "effect": "登場時  抽１張卡。將自己牌庫上面最多２張卡放置到移除區。可將自己移除區１張或以上的卡放置到場外。如這樣做，從自己手牌選擇最多１張能源需求「少於或等於被放置到場外的卡的張數」及AP消耗１的綠色角色卡，以休息狀態在自己場上登場。\n 主起動  在前線的情況  將自己移除區３張卡放置到場外。如這樣做，此角色在本回合中，獲得「此角色不會被BP4000或以上的角色阻擋。」。",
+    "effectHtml": "登場時  抽１張卡。將自己牌庫上面最多２張卡放置到移除區。可將自己移除區１張或以上的卡放置到場外。如這樣做，從自己手牌選擇最多１張能源需求「少於或等於被放置到場外的卡的張數」及AP消耗１的綠色角色卡，以休息狀態在自己場上登場。<br> 主起動  在前線的情況 <img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_turn1.png\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\"> 將自己移除區３張卡放置到場外。如這樣做，此角色在本回合中，獲得「此角色不會被BP4000或以上的角色阻擋。」。<br><img class=\"ua-keyword-icon\" src=\"https://rugiacreation.com/ua/images/ico_trigger_raid.png?v=20260529\" alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\">",
+    "nameHtml": "東城 綾 〈東城 綾〉",
+    "url": "https://rugiacreation.com/ua/search?Name=HK&Find1=ICG-1-016",
+    "source": "Rugia sync",
+    "variants": [
+      "SR"
+    ],
     "traits": [
       "▼"
     ]
